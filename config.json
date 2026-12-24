@@ -1,17 +1,20 @@
 {
   "public": {
     "default": {
-      "commerce-core-endpoint": "",
+      "commerce-core-endpoint": "http://m2devb2b.test/m2devb2b/pub/graphql",
       "commerce-endpoint": "https://na1-sandbox.api.commerce.adobe.com/5ABbyPjhjQ9tmDmSNFiAmB/graphql",
       "headers": {
+        "all": {
+          "Store": "default"
+        },
         "cs": {
-          "AC-View-ID": "91bb2e05-6df1-4382-b7df-fdf8b7adb081",
-          "AC-Price-Book-ID": "west_coast_inc"
+          "AC-View-ID": "61fc3eff-1d8c-4843-8154-d3072f7b89e0",
+          "AC-Price-Book-ID": "base::b6589fc6ab0dc82cf12099d1c2d40ab994e8410c"
         }
       },
       "commerce-b2b-enabled": false,
       "commerce-companies-enabled": false,
-      "commerce-assets-enabled": true,
+      "commerce-assets-enabled": false,
       "adobe-commerce-optimizer": true,
       "analytics": {
         "base-currency-code": "USD",
@@ -21,7 +24,7 @@
         "store-url": "https://main--acostorefront--adbtp.aem.page/",
         "store-view-currency-code": "USD",
         "storefront-template": "Other",
-        "view-id": "91bb2e05-6df1-4382-b7df-fdf8b7adb081"
+        "view-id": "61fc3eff-1d8c-4843-8154-d3072f7b89e0"
       },
       "plugins": {
         "picker": {
