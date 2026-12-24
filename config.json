@@ -1,7 +1,7 @@
 {
   "public": {
     "default": {
-      "commerce-core-endpoint": "http://m2devb2b.test/m2devb2b/pub/graphql",
+      "commerce-core-endpoint": "",
       "commerce-endpoint": "https://na1-sandbox.api.commerce.adobe.com/5ABbyPjhjQ9tmDmSNFiAmB/graphql",
       "headers": {
         "all": {
